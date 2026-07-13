@@ -1,0 +1,10 @@
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+book_progress.json
+settings.json
+book/
+error.log

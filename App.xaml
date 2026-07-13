@@ -1,0 +1,11 @@
+<Application x:Class="DockMini.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+    <Application.Resources>
+        <SolidColorBrush x:Key="TaskbarForeground" Color="#FFFFFF" />
+        <SolidColorBrush x:Key="FundRiseBrush" Color="#FF5252" />
+        <SolidColorBrush x:Key="FundFallBrush" Color="#4CAF50" />
+        <SolidColorBrush x:Key="DividerBrush" Color="#33FFFFFF" />
+    </Application.Resources>
+</Application>

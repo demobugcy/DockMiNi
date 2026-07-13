@@ -9,7 +9,7 @@
 | 语言 | 文件 |
 |------|------|
 | 🇨🇳 中文 | [README.md](README.md) |
-| 🇬🇧 English | [README.en.md](README.en.md) |
+| 🇬🇧 English | [README.en.md](docs/README.en.md) |
 
 ---
 

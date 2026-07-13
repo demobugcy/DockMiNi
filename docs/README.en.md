@@ -8,7 +8,7 @@
 
 | Language | File |
 |----------|------|
-| 🇨🇳 Chinese | [README.md](README.md) |
+| 🇨🇳 Chinese | [README.md](../README.md) |
 | 🇬🇧 English | [README.en.md](README.en.md) |
 
 ---
